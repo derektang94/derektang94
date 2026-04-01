@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Derek 👋
 
-<!--
-**derektang94/derektang94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Statistics @ University of Toronto
+💻 Aspiring Software Engineer (Full-Stack / ML)
+📍 Mississauga, Canada
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projects
+Financial Optimization Platform (Full‑stack stock analysis tool with real‑time API integration )
+Painting Classification ML Model (ML system achieving 91% validation accuracy)
+🧠 Skills
+Python, Java, JavaScript
+React, Flask, REST APIs
+Machine Learning, Data Analysis
+📫 Contact
+Email: derektang94@gmail.com
